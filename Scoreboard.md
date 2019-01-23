@@ -1,6 +1,6 @@
 | Matrix | Size (n+m) | Method | Iterations | MATLAB (s) | Julia (s) |
 |--------|--------------|--------|------------|------------|-----------|
-| Grcar | 2000+1000 | SPMR-SC | 71 | 2.91 | 0.0378 |
+| Grcar | 1000+500 | SPMR-SC | 71 | 2.91 | 0.0378 |
 | Maxwell (homogeneous #3) | 1504+481 | SPMR-NS | 242 | 13.2 | 1.14 |
 | Maxwell (homogeneous #3) | 1504+481 | SPQMR-NS | 264 | 14.7 | 1.24 |
 
