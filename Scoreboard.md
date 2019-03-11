@@ -10,6 +10,7 @@
 | Maxwell (homogeneous #4) | 6080+1985 | P-SPMR-NS | 7 | | | 0.697 |
 | Maxwell (homogeneous #5) | 24448+8065 | P-SPMR-NS | 7 | | | 3.79 |
 | Maxwell (homogeneous #6) | 98048+32513 | P-SPMR-NS | 7 | | | 23.7 |
+| Maxwell (homogeneous #7) | 392704+130561 | P-SPMR-NS | 7 | | | 143 |
 
 The times cited exclude factorization times for projectors and preconditioners.
 
